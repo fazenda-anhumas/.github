@@ -15,7 +15,7 @@ A Fazenda Anhumas é uma propriedade de família na zona rural de Ubirajara, int
 
 Queremos construir aqui uma fazenda modelo, com tecnologia, produção e turismo rural integrados. Ainda está quase tudo por fazer.
 
-<img src="https://fazendaanhumas.com.br/fotos/rio-ponte-de-pedra-21x9-1600.jpg" alt="Rio correndo entre pedras sob uma ponte com dois arcos, cercado de vegetação" width="100%">
+<img src="https://raw.githubusercontent.com/fazenda-anhumas/.github/main/profile/assets/rio.jpg" alt="Rio correndo entre pedras sob uma ponte com dois arcos, cercado de vegetação" width="100%">
 
 ### Por que uma fazenda no GitHub
 
